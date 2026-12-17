@@ -118,4 +118,4 @@ pour accéder à l'espace d'administration.
 
 BTS SIO · Option SLAM
 
-[GitHub](https://github.com/Gabin-Gns) · [LinkedIn](https://www.linkedin.com/in/gabin-genais/)
+[GitHub](https://github.com/Gabin-Gns) · [LinkedIn](https://www.linkedin.com/in/gabingenais/)
