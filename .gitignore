@@ -1,0 +1,27 @@
+# Configuration locale
+/config.php
+.env
+.env.*
+!.env.example
+
+# Base de données
+/bdd/*.sql
+
+# Documents de travail
+/docs/
+
+# Dépendances
+/vendor/
+/node_modules/
+
+# Éditeurs de code
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
+*.bak
+*.tmp
+error_log
+.DS_Store
+Thumbs.db
