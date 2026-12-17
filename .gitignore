@@ -8,7 +8,15 @@
 /bdd/*.sql
 
 # Documents de travail
-/docs/
+/docs/*
+
+# Captures autorisées pour GitHub
+!/docs/accueil/
+!/docs/admin/
+/docs/accueil/*
+/docs/admin/*
+!/docs/accueil/header + hero.png
+!/docs/admin/connexion.png
 
 # Dépendances
 /vendor/

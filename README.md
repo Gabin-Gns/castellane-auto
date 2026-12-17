@@ -10,6 +10,16 @@ Castellane Auto est un projet destiné à faciliter la gestion quotidienne d'une
 
 Il se compose d'un site vitrine accessible aux visiteurs et d'un espace d'administration sécurisé permettant de gérer les activités de l'établissement.
 
+## Aperçu du projet
+
+### Page d'accueil
+
+![Accueil](docs/accueil/header%20%2B%20hero.png)
+
+### Espace de connexion
+
+![Connexion](docs/admin/connexion.png)
+
 ## Fonctionnalités
 
 ### Site vitrine
