@@ -69,6 +69,49 @@ Il se compose d'un site vitrine accessible aux visiteurs et d'un espace d'admini
 - Validation des données côté serveur
 - Échappement des données affichées
 
+## Installation
+
+### Prérequis
+
+- PHP 8.4
+- MySQL 8
+- Apache
+- Extension PDO MySQL
+- Laragon ou environnement équivalent
+
+### 1. Récupérer le projet
+
+Cloner le dépôt depuis GitHub et placer le dossier
+dans le répertoire web du serveur local.
+
+### 2. Configurer la base de données
+
+- Démarrer Apache et MySQL.
+- Ouvrir phpMyAdmin.
+- Créer une base de données vide nommée `castellane`.
+- Importer le fichier `bdd/schema.sql`.
+
+### 3. Configurer l'application
+
+- Dupliquer le fichier `config.example.php`.
+- Renommer la copie en `config.php`.
+- Renseigner les paramètres de connexion à MySQL.
+
+### 4. Accéder au site
+
+Ouvrir l'adresse suivante dans le navigateur :
+
+http://localhost/castellane-auto/
+
+### Informations complémentaires
+
+Pour des raisons de confidentialité, le dépôt ne contient
+aucune donnée utilisateur ni aucun identifiant de connexion réel.
+
+Un compte administrateur doit être créé dans la table `admin`
+avec un mot de passe haché via la fonction PHP `password_hash()`
+pour accéder à l'espace d'administration.
+
 ## Auteur
 
 **Gabin Genais** — Développeur web

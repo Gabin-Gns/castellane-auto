@@ -6,6 +6,7 @@
 
 # Base de données
 /bdd/*.sql
+!/bdd/schema.sql
 
 # Documents de travail
 /docs/*
